@@ -1,0 +1,6 @@
+/**
+ * sitelink-disapproval-checker - Google Ads Script for SMBs
+ * Author: Thibault Fayol
+ */
+var CONFIG = { TEST_MODE: true };
+function main(){ Logger.log("Fetching disapproved sitelinks..."); }
